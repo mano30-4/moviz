@@ -1,0 +1,31 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="32" fill="#0D0F17"/>
+  <rect width="1200" height="630" rx="32" fill="url(#bgGlow)"/>
+  <circle cx="984" cy="132" r="204" fill="#9B5DE5" fill-opacity="0.18"/>
+  <circle cx="206" cy="528" r="220" fill="#FF9F1C" fill-opacity="0.18"/>
+  <rect x="74" y="74" width="1052" height="482" rx="28" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="118" y="210" fill="#FF9F1C" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">YOUR CINEMA, YOUR PICKS.</text>
+  <text x="112" y="330" fill="#E0E6F0" font-family="Inter, Arial, sans-serif" font-size="112" font-weight="900">moviz</text>
+  <text x="118" y="404" fill="#7A8FA6" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="500">
+    Browse-first movie discovery with premium motion, trailer previews,
+  </text>
+  <text x="118" y="448" fill="#7A8FA6" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="500">
+    static mock data, and a cinematic dark UI built with React + Vite.
+  </text>
+  <rect x="118" y="486" width="168" height="48" rx="24" fill="#FF9F1C"/>
+  <text x="156" y="517" fill="#0D0F17" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">Vite</text>
+  <rect x="304" y="486" width="190" height="48" rx="24" fill="#9B5DE5"/>
+  <text x="342" y="517" fill="#E0E6F0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">React 18</text>
+  <rect x="512" y="486" width="214" height="48" rx="24" fill="#171A25" stroke="#252B3A"/>
+  <text x="552" y="517" fill="#E0E6F0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">Tailwind CSS</text>
+  <defs>
+    <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(610 40) rotate(90) scale(590 950)">
+      <stop stop-color="#2A3144"/>
+      <stop offset="1" stop-color="#0D0F17"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="74" y1="74" x2="1126" y2="556" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171A25" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#111521" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+</svg>

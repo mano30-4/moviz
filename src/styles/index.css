@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: 224 20% 8%;
+  --color-surface: 226 21% 12%;
+  --color-border: 220 19% 19%;
+  --color-primary: 272 72% 63%;
+  --color-accent: 35 100% 55%;
+  --color-text: 213 28% 91%;
+  --color-text-muted: 214 18% 60%;
+}
+
+html {
+  color-scheme: dark;
+}
+
+html:not(.dark) {
+  --color-bg: 220 29% 97%;
+  --color-surface: 0 0% 100%;
+  --color-border: 220 19% 86%;
+  --color-primary: 272 63% 56%;
+  --color-accent: 35 93% 52%;
+  --color-text: 224 27% 15%;
+  --color-text-muted: 220 12% 40%;
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background font-sans text-foreground antialiased;
+  margin: 0;
+  min-width: 320px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a,
+input {
+  @apply outline-none;
+}
+
+::selection {
+  background: hsl(var(--color-primary) / 0.32);
+  color: hsl(var(--color-text));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
